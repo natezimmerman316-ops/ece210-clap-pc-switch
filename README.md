@@ -7,8 +7,8 @@ Custom acoustic-sensor circuit (TLC555 timer stage) and Arduino-controlled servo
 * **Source Code:** Full Arduino sketch available in [`clap_switch.ino`](./clap_switch.ino).
 
 ### 📐 Schematic & Code Flowchart
-![TLC555 and Servo Schematic](schematic.png)
-![Control Logic Flowchart](flowchart.png)
+![TLC555 and Servo Schematic](Schematic_ece-210Diagram_2026-12-20.png)
+![Control Logic Flowchart](Screenshot%202026-12-20%20122604.png)
 
 ### 🔧 Engineering Adaptability & Troubleshooting
 During the 1.5-week build, two hardware bottlenecks forced rapid field improvisation to hit the deadline:
@@ -16,4 +16,4 @@ During the 1.5-week build, two hardware bottlenecks forced rapid field improvisa
 * **Acoustic Sensitivity Tuning:** When microphone parts were delayed/limited, I coupled a small speaker diaphragm with firm paper to mechanically amplify clap vibrations into a reliable trigger signal.
 
 ### 📸 Working Prototype
-![Breadboard, Perfboard, and Servo Plunger Prototype](prototype.jpg)
+![Breadboard, Perfboard, and Servo Plunger Prototype](ECE210-image.jpg)
